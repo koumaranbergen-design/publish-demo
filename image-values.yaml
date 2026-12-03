@@ -1,0 +1,10 @@
+version: 1
+launch:
+  port: 80
+  custom_env_vars:
+    - name: API_URL
+      value: "https://demo.example.com"
+    - name: API_KEY
+      value: "demo-secret-value-123"
+    - name: LAB_PASSWORD
+      value: "$required"
